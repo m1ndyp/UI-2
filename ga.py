@@ -53,5 +53,19 @@ class GeneticAlgorithm:
         # ruletovy algoritmus(cim vyssi fitness, tym vacsiu sancu jednotlivec dostane)
         Sum = sum(ind.fitness for ind in population)
 
+        # ked sum je 0, znamena to, ze kazdy jednotlivec nepohrabal ani jedno policko a nevieme si teda vybrat to v rulete, pretoze nemame z coho
+        # teda vratime nahodneho jednotlivca 
         if Sum == 0:
-            return 
+            return copy.deepcopy(random.choice(population))
+
+        #v inom pripade ideme podla algoritmusu
+        r = random.uniform(0, Sum)
+
+        s = 0
+        for ind in population:
+            s += ind.fitness
+            # ked s > r, zastavit sa a vratit chromozom, pretoze to je presne to, co hladame
+            if s > r:
+                return copy.deepcopy(ind)
+        # zriedka sa stava, ale ked sa stane to, ze nenajdeme nic, vratime posledneho jednotlivca populacii
+        return copy.deepcopy(population[-1])

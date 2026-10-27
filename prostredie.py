@@ -106,7 +106,39 @@ class ZenGarden:
                     row, col = next_row, next_col
                     continue
 
-                
+                #Pred nim je bud kamen alebo pohrabane, teda musi odbocit
+                # Zistime, ci je volno vlavo
+                ldr, ldc = self.turn_left(dr, dc)
+                left_row = row + ldr
+                left_col = col + ldc
+                left_free = self.is_inside(left_row, left_col) and (grid[left_row][left_col] == 0)
 
+                # To iste pre pravy
+                rdr, rdc = self.turn_right(dr, dc)
+                right_row = row + rdr
+                right_col = col + rdc
+                right_free = self.is_inside(right_row, right_col) and (grid[right_row][right_col] == 0)
 
-
+                # Rozhodovanie
+                if left_free and right_free:
+                    # ak je volne z oboch stran, rozhodne preferencia genu
+                    if turn_pref == 0:
+                        dr, dc = ldr, ldc
+                        row, col = left_row, left_col
+                    else:
+                        dr, dc = rdr, rdc
+                        row, col = right_row, right_col
+                # V inych pripadoch je volne iba vpravo alebo vlavo, tak nemame vyber
+                elif left_free:
+                    dr, dc = ldr, ldc
+                    row, col = left_row, left_col
+                elif right_free:
+                    dr, dc = rdr, rdc
+                    row, col = right_row, right_col
+                # Ked toto vsetko preslo, tak nevie kak sa ma otocit
+                else:
+                    trapped = True
+                    break
+            if trapped:
+                return raked_count, grid
+        return raked_count, grid

@@ -1,0 +1,112 @@
+class ZenGarden:
+    def __init__(self, width: int, height: int, stones):
+        self.width = width
+        self.height = height
+        self.stones = set(stones)
+        self.max_fitness = (self.width * self.height) - len(self.stones)
+        self.perimeter_size = 2 * (self.width + self.height)
+        self.max_genes = self.width + self.height + len(self.stones)
+    
+    def create_empty_grid(self):
+        # Vytvarame 2D pole, kde 0 je cisty, nepohrabany piesok, -1 je kamen
+        grid = []
+
+        #Pre jednotku vysky vygenerujeme riadok
+        for i in range(self.height):
+            row = []
+            for j in range(self.width):
+                row.append(0)
+            grid.append(row)
+
+        #Pridame kamene
+        for r, c in self.stones:
+            grid[r][c] = -1
+        return grid
+
+    def print_grid(self, grid):
+        for r, row in enumerate(grid):
+            row_str = []
+            for val in row:
+                if val == -1:
+                    row_str.append(" K")
+                elif val == 0:
+                    row_str.append(" .")
+                else:
+                    row_str.append(f"{val:2}")    
+            print(f"{r:2} | " + " ".join(row_str))
+
+    def get_perimeter_entry(self, index):
+        idx = index % self.perimeter_size
+        w = self.width
+        h = self.height
+
+        # 0 1 2 3 4 5 6 7 8 9 10 11 
+        # 43                     12
+        # 42                     13
+        # 41                     14
+        #...
+        # Ak je index mensi ako width, tak je to horny okraj
+        if idx < w:
+            return 0, idx, 1, 0
+        # Pravy okraj
+        elif idx < w + h:
+            row = idx - w
+            return row, w - 1, 0, -1
+        # Dolny okraj
+        elif idx < 2*w + h:
+            col = w - 1 - (idx - (w + h))
+            return h - 1, col, -1, 0
+        # Lavy okraj
+        else:
+            row = h - 1 - (idx - (2 * w + h))
+            return row, 0, 0, 1
+
+    def is_inside(self, rows, columns):
+        #funkcia, ktora preveruje, ci je policko vo vnutri zahrady
+        return 0 <= rows < self.height and 0 <= columns < self.width
+
+    def turn_left(self, dr, dc):
+        # otocenie vlavo relativne mnichovi
+        return -dc, dr
+
+    def turn_right(self, dr, dc):
+        # otocenie vpravo relativne mnichovi
+        return dc, -dr
+
+    def simulate(self, chromosome):
+        grid = self.create_empty_grid()
+        # pocet pohrabanych policiek
+        raked_count = 0
+        #id aktualneho tahu
+        stroke_id = 1
+
+        for entry_idx, turn_pref in chromosome:
+            row, col, dr, dc = self.get_perimeter_entry(entry_idx)
+
+            # ked narazil na kamen, pokracuje od noveho
+            if grid[row][col] != 0:
+                continue
+
+            trapped = False
+            while True:
+                grid[row][col] = stroke_id
+                raked_count += 1
+
+                #pozrieme sa na policko pred seba
+                next_row = row + dr
+                next_col = col + dc
+
+                # vysiel von -> tah je uspesne hotovy
+                if not self.is_inside(next_row, next_col):
+                    stroke_id += 1
+                    break
+
+                # pred nim je cisty piesok, urobi krok rovno
+                if grid[next_row][next_col] == 0:
+                    row, col = next_row, next_col
+                    continue
+
+                
+
+
+

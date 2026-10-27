@@ -1,4 +1,4 @@
-from zadanie2Pyrizhok import ZenGarden
+from prostredie import ZenGarden
 
 sample_stones = [
     (1, 5),
@@ -10,6 +10,7 @@ sample_stones = [
 ]
 
 garden = ZenGarden(12, 10, sample_stones)
+
 print("!\t\tPOCIATOCNY STAV\t\t!")
 grid = garden.create_empty_grid()
 garden.print_grid(grid)

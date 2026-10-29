@@ -11,7 +11,7 @@ sample_stones = [
 
 garden = ZenGarden(12, 10, sample_stones)
 
-print("!\t\tPOCIATOCNY STAV\t\t!")
+print("\n\t!   \tPOCIATOCNY STAV\t    !")
 grid = garden.create_empty_grid()
 garden.print_grid(grid)
-print(f"Cielovy fitness: {garden.max_fitness}")
+print(f"\nCielovy fitness: {garden.max_fitness}")

@@ -9,18 +9,47 @@ class ZenGarden:
 
     @classmethod
     def load_from_file(cls, filename):
-        #metoda na nacitanie konfiguracie zo suboru
-        with open(filename, "r") as f:
-            lines = [line.strip() for line in f if line.strip()]
-        width, height = map(int, lines[0].split())
-
-        stones = []
-
-        for line in lines[1:]:
-            r, c = map(int, line.split())
-            stones.append((r, c))
-
-        return cls(width, height, stones)    
+        try:
+            with open(filename, "r") as f:
+                lines = [line.strip() for line in f if line.strip() and not line.startswith("#")]
+        except FileNotFoundError:
+            raise FileNotFoundError(f"Chyba: subor '{filename}' neexistuje")
+        if not lines:
+            raise ValueError(f"Chyba: subor '{filename}' je prazdny") 
+        #Validacia rozmerov 
+        first_line = lines[0].split()
+        if len(first_line) != 2:
+            raise ValueError(f"Chyba na riadku 1: Ocakavaju sa 2 rozmery (sirka vyska), najdene: '{lines[0]}'")
+        try:
+            width, height = int(first_line[0]), int(first_line[1])
+        except ValueError:
+            raise ValueError(f"Chyba na riadku 1: Rozmery musia byt cele cisla, zadane: '{lines[0]}'")
+        if width <= 0 or height <= 0:
+            raise ValueError(f"Chyba: Rozmery zahrady musia byt kladne cisla! Zadane: sirka={width}, vyska={height}")
+        #  Validacia kamenov (dalsie riadky)
+        stones = set()
+        for line_num, line in enumerate(lines[1:], start=2):
+            parts = line.split()
+            if len(parts) != 2:
+                raise ValueError(f"Chyba na riadku {line_num}: Kamen musi mat 2 suradnice (riadok stlpec), zadane: '{line}'")
+            try:
+                r, c = int(parts[0]), int(parts[1])
+            except ValueError:
+                raise ValueError(f"Chyba na riadku {line_num}: Suradnice kamena musia byt cele cisla: '{line}'")
+                    # Kontrola ci je kamen vo vnutri zahrady
+            if not (0 <= r < height and 0 <= c < width):
+                raise ValueError(
+                    f"Chyba na riadku {line_num}: Kamen [{r}, {c}] je mimo hranic zahrady (vyska: 0..{height-1}, sirka: 0..{width-1})!"
+                )
+            # Kontrola duplicity
+            if (r, c) in stones:
+                print(f"[VAROVANIE] Riadok {line_num}: Duplicitny kamen [{r}, {c}] bol ignorovany.")
+            else:
+                stones.add((r, c))
+        # Kontrola ci nie je cela zahrada z kamenov
+        if len(stones) >= width * height:
+            raise ValueError("Chyba: Pocet kamenov pokryva celu plochu zahrady, nie je co hrabat!")
+        return cls(width, height, list(stones))
     def create_empty_grid(self):
         # Vytvarame 2D pole, kde 0 je cisty, nepohrabany piesok, -1 je kamen
         grid = []

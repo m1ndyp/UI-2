@@ -6,7 +6,21 @@ class ZenGarden:
         self.max_fitness = (self.width * self.height) - len(self.stones)
         self.perimeter_size = 2 * (self.width + self.height)
         self.max_genes = self.width + self.height + len(self.stones)
-    
+
+    @classmethod
+    def load_from_file(cls, filename):
+        #metoda na nacitanie konfiguracie zo suboru
+        with open(filename, "r") as f:
+            lines = [line.strip() for line in f if line.strip()]
+        width, height = map(int, lines[0].split())
+
+        stones = []
+
+        for line in lines[1:]:
+            r, c = map(int, line.split())
+            stones.append((r, c))
+
+        return cls(width, height, stones)    
     def create_empty_grid(self):
         # Vytvarame 2D pole, kde 0 je cisty, nepohrabany piesok, -1 je kamen
         grid = []

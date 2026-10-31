@@ -26,7 +26,7 @@ class Individual:
         return [g.to_tuple() for g in self.genes]
 
 class GeneticAlgorithm:
-    def __init__(self, garden, pop_size=100, generations=200, mutation_rate=0.08, crossover_rate=0.85, elitism_count=2):
+    def __init__(self, garden, pop_size=100, generations=200, mutation_rate=0.12, crossover_rate=0.85, elitism_count=2):
         self.garden = garden
         self.pop_size = pop_size
         self.generations = generations

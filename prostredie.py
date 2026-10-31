@@ -16,7 +16,7 @@ class ZenGarden:
             raise FileNotFoundError(f"Chyba: subor '{filename}' neexistuje")
         if not lines:
             raise ValueError(f"Chyba: subor '{filename}' je prazdny") 
-        #Validacia rozmerov 
+        # Validacia rozmerov 
         first_line = lines[0].split()
         if len(first_line) != 2:
             raise ValueError(f"Chyba na riadku 1: Ocakavaju sa 2 rozmery (sirka vyska), najdene: '{lines[0]}'")

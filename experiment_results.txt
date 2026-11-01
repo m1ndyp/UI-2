@@ -19,211 +19,246 @@ Konfiguracia         Priem. fitness    Uspesnosť        Gen. uspech
 
 !	 Zaciname Evoluciu (ROULETTE) 	!
 Gen   0 | Najlepsy fitness:  98/114 | Priemer  56.4
-Gen  10 | Najlepsy fitness: 111/114 | Priemer  75.8
-Gen  20 | Najlepsy fitness: 112/114 | Priemer  77.5
-Gen  30 | Najlepsy fitness: 112/114 | Priemer  79.5
-Gen  40 | Najlepsy fitness: 113/114 | Priemer  78.0
-Gen  45 | Najlepsy fitness: 114/114 | Priemer  81.7
-
- 	 Nasli sme 100% riesenie v Generacii 45!
+Gen  10 | Najlepsy fitness: 109/114 | Priemer  72.2
+Gen  20 | Najlepsy fitness: 109/114 | Priemer  77.6
+Gen  30 | Najlepsy fitness: 111/114 | Priemer  74.6
+Gen  40 | Najlepsy fitness: 113/114 | Priemer  75.4
+Gen  50 | Najlepsy fitness: 113/114 | Priemer  78.4
+Gen  60 | Najlepsy fitness: 113/114 | Priemer  79.6
+Gen  70 | Najlepsy fitness: 114/114 | Priemer  77.9
+Gen  80 | Najlepsy fitness: 114/114 | Priemer  77.1
+Gen  90 | Najlepsy fitness: 114/114 | Priemer  82.3
+Gen 100 | Najlepsy fitness: 114/114 | Priemer  81.8
+Gen 110 | Najlepsy fitness: 114/114 | Priemer  79.5
+Gen 120 | Najlepsy fitness: 114/114 | Priemer  80.1
+Gen 130 | Najlepsy fitness: 114/114 | Priemer  76.5
+Gen 140 | Najlepsy fitness: 114/114 | Priemer  77.5
 
 !	 Zaciname Evoluciu (ROULETTE) 	!
 Gen   0 | Najlepsy fitness: 105/114 | Priemer  58.4
-Gen  10 | Najlepsy fitness: 107/114 | Priemer  71.6
-Gen  12 | Najlepsy fitness: 114/114 | Priemer  71.1
+Gen  10 | Najlepsy fitness: 111/114 | Priemer  70.3
+Gen  12 | Najlepsy fitness: 114/114 | Priemer  73.9
 
  	 Nasli sme 100% riesenie v Generacii 12!
 
 !	 Zaciname Evoluciu (ROULETTE) 	!
 Gen   0 | Najlepsy fitness: 103/114 | Priemer  59.8
-Gen  10 | Najlepsy fitness: 108/114 | Priemer  68.2
-Gen  20 | Najlepsy fitness: 113/114 | Priemer  76.2
-Gen  30 | Najlepsy fitness: 113/114 | Priemer  78.6
-Gen  34 | Najlepsy fitness: 114/114 | Priemer  82.5
-
- 	 Nasli sme 100% riesenie v Generacii 34!
+Gen  10 | Najlepsy fitness: 108/114 | Priemer  69.9
+Gen  20 | Najlepsy fitness: 112/114 | Priemer  76.5
+Gen  30 | Najlepsy fitness: 112/114 | Priemer  75.2
+Gen  40 | Najlepsy fitness: 114/114 | Priemer  78.5
+Gen  50 | Najlepsy fitness: 114/114 | Priemer  78.7
+Gen  60 | Najlepsy fitness: 114/114 | Priemer  82.5
+Gen  70 | Najlepsy fitness: 114/114 | Priemer  84.9
+Gen  80 | Najlepsy fitness: 114/114 | Priemer  76.7
+Gen  90 | Najlepsy fitness: 114/114 | Priemer  81.8
+Gen 100 | Najlepsy fitness: 114/114 | Priemer  78.2
+Gen 110 | Najlepsy fitness: 114/114 | Priemer  80.3
+Gen 120 | Najlepsy fitness: 114/114 | Priemer  76.8
+Gen 130 | Najlepsy fitness: 114/114 | Priemer  82.3
+Gen 140 | Najlepsy fitness: 114/114 | Priemer  80.0
 
 !	 Zaciname Evoluciu (ROULETTE) 	!
 Gen   0 | Najlepsy fitness:  99/114 | Priemer  60.1
-Gen  10 | Najlepsy fitness: 109/114 | Priemer  74.1
-Gen  18 | Najlepsy fitness: 114/114 | Priemer  79.0
-
- 	 Nasli sme 100% riesenie v Generacii 18!
+Gen  10 | Najlepsy fitness: 112/114 | Priemer  75.4
+Gen  20 | Najlepsy fitness: 113/114 | Priemer  79.4
+Gen  30 | Najlepsy fitness: 113/114 | Priemer  76.2
+Gen  40 | Najlepsy fitness: 114/114 | Priemer  77.0
+Gen  50 | Najlepsy fitness: 114/114 | Priemer  77.1
+Gen  60 | Najlepsy fitness: 114/114 | Priemer  76.1
+Gen  70 | Najlepsy fitness: 114/114 | Priemer  80.6
+Gen  80 | Najlepsy fitness: 114/114 | Priemer  83.0
+Gen  90 | Najlepsy fitness: 114/114 | Priemer  83.1
+Gen 100 | Najlepsy fitness: 114/114 | Priemer  80.1
+Gen 110 | Najlepsy fitness: 114/114 | Priemer  76.7
+Gen 120 | Najlepsy fitness: 114/114 | Priemer  79.5
+Gen 130 | Najlepsy fitness: 114/114 | Priemer  82.0
+Gen 140 | Najlepsy fitness: 114/114 | Priemer  84.9
 
 !	 Zaciname Evoluciu (ROULETTE) 	!
 Gen   0 | Najlepsy fitness: 100/114 | Priemer  60.7
-Gen  10 | Najlepsy fitness: 111/114 | Priemer  69.5
-Gen  11 | Najlepsy fitness: 114/114 | Priemer  76.7
+Gen  10 | Najlepsy fitness: 105/114 | Priemer  72.8
+Gen  20 | Najlepsy fitness: 112/114 | Priemer  73.9
+Gen  21 | Najlepsy fitness: 114/114 | Priemer  74.4
 
- 	 Nasli sme 100% riesenie v Generacii 11!
-Ruleta                     114.00         100%               25.0
-  seed 42: fitness 114, úspech po 46 generáciách
+ 	 Nasli sme 100% riesenie v Generacii 21!
+Ruleta                     114.00          40%               17.5
+  seed 42: fitness 114, dosiahnutý limit 150 generácií, mnich uviazol
   seed 43: fitness 114, úspech po 13 generáciách
-  seed 44: fitness 114, úspech po 35 generáciách
-  seed 45: fitness 114, úspech po 19 generáciách
-  seed 46: fitness 114, úspech po 12 generáciách
+  seed 44: fitness 114, dosiahnutý limit 150 generácií, mnich uviazol
+  seed 45: fitness 114, dosiahnutý limit 150 generácií, mnich uviazol
+  seed 46: fitness 114, úspech po 22 generáciách
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness:  98/114 | Priemer  56.4
-Gen   6 | Najlepsy fitness: 114/114 | Priemer  83.3
+Gen  10 | Najlepsy fitness: 112/114 | Priemer  89.9
+Gen  20 | Najlepsy fitness: 112/114 | Priemer  92.9
+Gen  22 | Najlepsy fitness: 114/114 | Priemer  97.1
 
- 	 Nasli sme 100% riesenie v Generacii 6!
+ 	 Nasli sme 100% riesenie v Generacii 22!
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness: 105/114 | Priemer  58.4
-Gen   5 | Najlepsy fitness: 114/114 | Priemer  89.3
+Gen   8 | Najlepsy fitness: 114/114 | Priemer  89.8
 
- 	 Nasli sme 100% riesenie v Generacii 5!
+ 	 Nasli sme 100% riesenie v Generacii 8!
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness: 103/114 | Priemer  59.8
-Gen  10 | Najlepsy fitness: 113/114 | Priemer  89.0
-Gen  20 | Najlepsy fitness: 113/114 | Priemer  95.3
-Gen  30 | Najlepsy fitness: 113/114 | Priemer  98.4
-Gen  40 | Najlepsy fitness: 113/114 | Priemer  98.6
-Gen  50 | Najlepsy fitness: 113/114 | Priemer  99.0
-Gen  60 | Najlepsy fitness: 113/114 | Priemer 100.8
-Gen  70 | Najlepsy fitness: 113/114 | Priemer  93.6
-Gen  80 | Najlepsy fitness: 113/114 | Priemer  94.4
-Gen  90 | Najlepsy fitness: 113/114 | Priemer  97.4
-Gen 100 | Najlepsy fitness: 113/114 | Priemer  90.9
-Gen 110 | Najlepsy fitness: 113/114 | Priemer  97.6
-Gen 120 | Najlepsy fitness: 113/114 | Priemer  93.6
-Gen 130 | Najlepsy fitness: 113/114 | Priemer  95.2
-Gen 140 | Najlepsy fitness: 114/114 | Priemer  95.5
-
- 	 Nasli sme 100% riesenie v Generacii 140!
+Gen  10 | Najlepsy fitness: 114/114 | Priemer  96.3
+Gen  20 | Najlepsy fitness: 114/114 | Priemer 100.6
+Gen  30 | Najlepsy fitness: 114/114 | Priemer  99.9
+Gen  40 | Najlepsy fitness: 114/114 | Priemer 100.6
+Gen  50 | Najlepsy fitness: 114/114 | Priemer 102.3
+Gen  60 | Najlepsy fitness: 114/114 | Priemer  98.3
+Gen  70 | Najlepsy fitness: 114/114 | Priemer  97.7
+Gen  80 | Najlepsy fitness: 114/114 | Priemer  93.9
+Gen  90 | Najlepsy fitness: 114/114 | Priemer  99.5
+Gen 100 | Najlepsy fitness: 114/114 | Priemer  95.0
+Gen 110 | Najlepsy fitness: 114/114 | Priemer  99.1
+Gen 120 | Najlepsy fitness: 114/114 | Priemer  96.0
+Gen 130 | Najlepsy fitness: 114/114 | Priemer  97.2
+Gen 140 | Najlepsy fitness: 114/114 | Priemer  97.3
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness:  99/114 | Priemer  60.1
-Gen  10 | Najlepsy fitness: 111/114 | Priemer  87.8
-Gen  20 | Najlepsy fitness: 112/114 | Priemer  93.9
-Gen  30 | Najlepsy fitness: 112/114 | Priemer  94.2
-Gen  33 | Najlepsy fitness: 114/114 | Priemer 101.7
+Gen  10 | Najlepsy fitness: 114/114 | Priemer  93.4
+Gen  20 | Najlepsy fitness: 114/114 | Priemer 102.6
+Gen  30 | Najlepsy fitness: 114/114 | Priemer 104.5
 
- 	 Nasli sme 100% riesenie v Generacii 33!
+ 	 Nasli sme 100% riesenie v Generacii 30!
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness: 100/114 | Priemer  60.7
-Gen   9 | Najlepsy fitness: 114/114 | Priemer  91.2
+Gen   8 | Najlepsy fitness: 114/114 | Priemer  93.9
 
- 	 Nasli sme 100% riesenie v Generacii 9!
-Turnaj                     114.00         100%               39.6
-  seed 42: fitness 114, úspech po 7 generáciách
-  seed 43: fitness 114, úspech po 6 generáciách
-  seed 44: fitness 114, úspech po 141 generáciách
-  seed 45: fitness 114, úspech po 34 generáciách
-  seed 46: fitness 114, úspech po 10 generáciách
+ 	 Nasli sme 100% riesenie v Generacii 8!
+Turnaj                     114.00          80%               18.0
+  seed 42: fitness 114, úspech po 23 generáciách
+  seed 43: fitness 114, úspech po 9 generáciách
+  seed 44: fitness 114, dosiahnutý limit 150 generácií, mnich uviazol
+  seed 45: fitness 114, úspech po 31 generáciách
+  seed 46: fitness 114, úspech po 9 generáciách
 
 ======================================================================
-Velkosť populacie
+Velkost populacie
 ======================================================================
 Konfiguracia         Priem. fitness    Uspesnosť        Gen. uspech
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness:  89/114 | Priemer  54.2
-Gen  10 | Najlepsy fitness: 106/114 | Priemer  92.0
-Gen  20 | Najlepsy fitness: 106/114 | Priemer  89.9
-Gen  30 | Najlepsy fitness: 113/114 | Priemer  98.2
-Gen  32 | Najlepsy fitness: 114/114 | Priemer  97.0
+Gen  10 | Najlepsy fitness: 108/114 | Priemer  89.5
+Gen  20 | Najlepsy fitness: 113/114 | Priemer 101.9
+Gen  30 | Najlepsy fitness: 113/114 | Priemer 100.6
+Gen  40 | Najlepsy fitness: 114/114 | Priemer 104.2
+Gen  44 | Najlepsy fitness: 114/114 | Priemer 102.1
 
- 	 Nasli sme 100% riesenie v Generacii 32!
+ 	 Nasli sme 100% riesenie v Generacii 44!
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness: 105/114 | Priemer  58.2
-Gen   7 | Najlepsy fitness: 114/114 | Priemer  93.5
+Gen   6 | Najlepsy fitness: 114/114 | Priemer  95.5
 
- 	 Nasli sme 100% riesenie v Generacii 7!
+ 	 Nasli sme 100% riesenie v Generacii 6!
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness:  92/114 | Priemer  61.2
-Gen  10 | Najlepsy fitness: 111/114 | Priemer  92.5
-Gen  20 | Najlepsy fitness: 112/114 | Priemer  91.2
-Gen  30 | Najlepsy fitness: 113/114 | Priemer  95.2
-Gen  40 | Najlepsy fitness: 113/114 | Priemer  96.0
-Gen  50 | Najlepsy fitness: 113/114 | Priemer  95.5
-Gen  60 | Najlepsy fitness: 113/114 | Priemer  96.9
-Gen  61 | Najlepsy fitness: 114/114 | Priemer  97.3
-
- 	 Nasli sme 100% riesenie v Generacii 61!
+Gen  10 | Najlepsy fitness: 108/114 | Priemer  92.8
+Gen  20 | Najlepsy fitness: 112/114 | Priemer  95.0
+Gen  30 | Najlepsy fitness: 112/114 | Priemer  95.1
+Gen  40 | Najlepsy fitness: 114/114 | Priemer  96.4
+Gen  50 | Najlepsy fitness: 114/114 | Priemer 101.8
+Gen  60 | Najlepsy fitness: 114/114 | Priemer  98.0
+Gen  70 | Najlepsy fitness: 114/114 | Priemer  96.1
+Gen  80 | Najlepsy fitness: 114/114 | Priemer  99.3
+Gen  90 | Najlepsy fitness: 114/114 | Priemer 105.2
+Gen 100 | Najlepsy fitness: 114/114 | Priemer 100.0
+Gen 110 | Najlepsy fitness: 114/114 | Priemer 105.1
+Gen 120 | Najlepsy fitness: 114/114 | Priemer 105.4
+Gen 130 | Najlepsy fitness: 114/114 | Priemer 102.9
+Gen 140 | Najlepsy fitness: 114/114 | Priemer  98.1
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness:  80/114 | Priemer  52.7
-Gen  10 | Najlepsy fitness: 105/114 | Priemer  89.6
-Gen  20 | Najlepsy fitness: 109/114 | Priemer  99.0
-Gen  30 | Najlepsy fitness: 113/114 | Priemer  89.9
-Gen  40 | Najlepsy fitness: 113/114 | Priemer 102.0
-Gen  50 | Najlepsy fitness: 113/114 | Priemer  90.9
-Gen  60 | Najlepsy fitness: 113/114 | Priemer  94.9
-Gen  70 | Najlepsy fitness: 113/114 | Priemer  97.9
-Gen  80 | Najlepsy fitness: 113/114 | Priemer  95.9
-Gen  90 | Najlepsy fitness: 113/114 | Priemer  96.7
-Gen 100 | Najlepsy fitness: 113/114 | Priemer  91.5
-Gen 110 | Najlepsy fitness: 113/114 | Priemer  96.1
-Gen 120 | Najlepsy fitness: 113/114 | Priemer  89.4
-Gen 130 | Najlepsy fitness: 113/114 | Priemer  98.7
-Gen 140 | Najlepsy fitness: 113/114 | Priemer  93.6
-Gen 141 | Najlepsy fitness: 114/114 | Priemer  91.4
+Gen  10 | Najlepsy fitness: 111/114 | Priemer  93.6
+Gen  20 | Najlepsy fitness: 111/114 | Priemer  95.0
+Gen  30 | Najlepsy fitness: 113/114 | Priemer  94.6
+Gen  40 | Najlepsy fitness: 114/114 | Priemer  97.9
+Gen  42 | Najlepsy fitness: 114/114 | Priemer  91.0
 
- 	 Nasli sme 100% riesenie v Generacii 141!
+ 	 Nasli sme 100% riesenie v Generacii 42!
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness:  95/114 | Priemer  60.4
-Gen  10 | Najlepsy fitness: 111/114 | Priemer  97.0
-Gen  20 | Najlepsy fitness: 112/114 | Priemer 105.8
-Gen  27 | Najlepsy fitness: 114/114 | Priemer  95.7
+Gen  10 | Najlepsy fitness: 112/114 | Priemer  95.1
+Gen  20 | Najlepsy fitness: 112/114 | Priemer 102.4
+Gen  30 | Najlepsy fitness: 114/114 | Priemer  94.0
+Gen  40 | Najlepsy fitness: 114/114 | Priemer 101.7
+Gen  50 | Najlepsy fitness: 114/114 | Priemer  97.4
+Gen  57 | Najlepsy fitness: 114/114 | Priemer 101.9
 
- 	 Nasli sme 100% riesenie v Generacii 27!
-Populácia 30               114.00         100%               54.6
-  seed 42: fitness 114, úspech po 33 generáciách
-  seed 43: fitness 114, úspech po 8 generáciách
-  seed 44: fitness 114, úspech po 62 generáciách
-  seed 45: fitness 114, úspech po 142 generáciách
-  seed 46: fitness 114, úspech po 28 generáciách
-Populácia 100              114.00         100%               39.6
-  seed 42: fitness 114, úspech po 7 generáciách
-  seed 43: fitness 114, úspech po 6 generáciách
-  seed 44: fitness 114, úspech po 141 generáciách
-  seed 45: fitness 114, úspech po 34 generáciách
-  seed 46: fitness 114, úspech po 10 generáciách
+ 	 Nasli sme 100% riesenie v Generacii 57!
+Populacia 30               114.00          80%               38.2
+  seed 42: fitness 114, úspech po 45 generáciách
+  seed 43: fitness 114, úspech po 7 generáciách
+  seed 44: fitness 114, dosiahnutý limit 150 generácií, mnich uviazol
+  seed 45: fitness 114, úspech po 43 generáciách
+  seed 46: fitness 114, úspech po 58 generáciách
+Populacia 100              114.00          80%               18.0
+  seed 42: fitness 114, úspech po 23 generáciách
+  seed 43: fitness 114, úspech po 9 generáciách
+  seed 44: fitness 114, dosiahnutý limit 150 generácií, mnich uviazol
+  seed 45: fitness 114, úspech po 31 generáciách
+  seed 46: fitness 114, úspech po 9 generáciách
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness:  98/114 | Priemer  57.8
-Gen  10 | Najlepsy fitness: 114/114 | Priemer  84.9
+Gen  10 | Najlepsy fitness: 111/114 | Priemer  84.4
+Gen  16 | Najlepsy fitness: 114/114 | Priemer  89.2
 
- 	 Nasli sme 100% riesenie v Generacii 10!
+ 	 Nasli sme 100% riesenie v Generacii 16!
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness: 105/114 | Priemer  59.1
-Gen   4 | Najlepsy fitness: 114/114 | Priemer  81.4
+Gen   4 | Najlepsy fitness: 114/114 | Priemer  83.5
 
  	 Nasli sme 100% riesenie v Generacii 4!
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness: 107/114 | Priemer  58.7
-Gen  10 | Najlepsy fitness: 114/114 | Priemer  85.7
+Gen  10 | Najlepsy fitness: 114/114 | Priemer  86.8
 
  	 Nasli sme 100% riesenie v Generacii 10!
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness:  99/114 | Priemer  60.1
-Gen  10 | Najlepsy fitness: 111/114 | Priemer  88.1
-Gen  17 | Najlepsy fitness: 114/114 | Priemer  94.0
+Gen  10 | Najlepsy fitness: 112/114 | Priemer  88.6
+Gen  16 | Najlepsy fitness: 114/114 | Priemer  94.2
 
- 	 Nasli sme 100% riesenie v Generacii 17!
+ 	 Nasli sme 100% riesenie v Generacii 16!
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness: 100/114 | Priemer  59.3
-Gen  10 | Najlepsy fitness: 110/114 | Priemer  86.0
-Gen  15 | Najlepsy fitness: 114/114 | Priemer  88.2
-
- 	 Nasli sme 100% riesenie v Generacii 15!
-Populácia 200              114.00         100%               12.2
-  seed 42: fitness 114, úspech po 11 generáciách
+Gen  10 | Najlepsy fitness: 114/114 | Priemer  81.1
+Gen  20 | Najlepsy fitness: 114/114 | Priemer  91.7
+Gen  30 | Najlepsy fitness: 114/114 | Priemer  93.9
+Gen  40 | Najlepsy fitness: 114/114 | Priemer  96.9
+Gen  50 | Najlepsy fitness: 114/114 | Priemer  96.7
+Gen  60 | Najlepsy fitness: 114/114 | Priemer  97.6
+Gen  70 | Najlepsy fitness: 114/114 | Priemer  97.5
+Gen  80 | Najlepsy fitness: 114/114 | Priemer  99.9
+Gen  90 | Najlepsy fitness: 114/114 | Priemer  97.9
+Gen 100 | Najlepsy fitness: 114/114 | Priemer  96.7
+Gen 110 | Najlepsy fitness: 114/114 | Priemer  95.5
+Gen 120 | Najlepsy fitness: 114/114 | Priemer  95.6
+Gen 130 | Najlepsy fitness: 114/114 | Priemer  95.8
+Gen 140 | Najlepsy fitness: 114/114 | Priemer  98.3
+Populacia 200              114.00          80%               12.5
+  seed 42: fitness 114, úspech po 17 generáciách
   seed 43: fitness 114, úspech po 5 generáciách
   seed 44: fitness 114, úspech po 11 generáciách
-  seed 45: fitness 114, úspech po 18 generáciách
-  seed 46: fitness 114, úspech po 16 generáciách
+  seed 45: fitness 114, úspech po 17 generáciách
+  seed 46: fitness 114, dosiahnutý limit 150 generácií, mnich uviazol
 
 ======================================================================
 Miera mutacie
@@ -232,130 +267,138 @@ Konfiguracia         Priem. fitness    Uspesnosť        Gen. uspech
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness:  98/114 | Priemer  56.4
-Gen  10 | Najlepsy fitness: 112/114 | Priemer 105.0
-Gen  20 | Najlepsy fitness: 112/114 | Priemer 107.8
-Gen  27 | Najlepsy fitness: 114/114 | Priemer 107.0
-
- 	 Nasli sme 100% riesenie v Generacii 27!
+Gen  10 | Najlepsy fitness: 111/114 | Priemer  96.1
+Gen  20 | Najlepsy fitness: 113/114 | Priemer 108.9
+Gen  30 | Najlepsy fitness: 113/114 | Priemer 108.0
+Gen  40 | Najlepsy fitness: 113/114 | Priemer 110.4
+Gen  50 | Najlepsy fitness: 114/114 | Priemer 109.6
+Gen  60 | Najlepsy fitness: 114/114 | Priemer 109.1
+Gen  70 | Najlepsy fitness: 114/114 | Priemer 111.2
+Gen  80 | Najlepsy fitness: 114/114 | Priemer 109.6
+Gen  90 | Najlepsy fitness: 114/114 | Priemer 111.4
+Gen 100 | Najlepsy fitness: 114/114 | Priemer 109.5
+Gen 110 | Najlepsy fitness: 114/114 | Priemer 110.5
+Gen 120 | Najlepsy fitness: 114/114 | Priemer 108.9
+Gen 130 | Najlepsy fitness: 114/114 | Priemer 110.0
+Gen 140 | Najlepsy fitness: 114/114 | Priemer 111.2
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness: 105/114 | Priemer  58.4
-Gen   6 | Najlepsy fitness: 114/114 | Priemer 107.8
+Gen   5 | Najlepsy fitness: 114/114 | Priemer 103.5
 
- 	 Nasli sme 100% riesenie v Generacii 6!
+ 	 Nasli sme 100% riesenie v Generacii 5!
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness: 103/114 | Priemer  59.8
-Gen  10 | Najlepsy fitness: 113/114 | Priemer 103.1
-Gen  20 | Najlepsy fitness: 113/114 | Priemer 108.0
-Gen  30 | Najlepsy fitness: 113/114 | Priemer 106.2
-Gen  40 | Najlepsy fitness: 113/114 | Priemer 109.6
-Gen  50 | Najlepsy fitness: 113/114 | Priemer 108.3
-Gen  60 | Najlepsy fitness: 113/114 | Priemer 108.9
-Gen  70 | Najlepsy fitness: 113/114 | Priemer 108.7
-Gen  80 | Najlepsy fitness: 113/114 | Priemer 109.1
-Gen  90 | Najlepsy fitness: 113/114 | Priemer 112.1
-Gen 100 | Najlepsy fitness: 113/114 | Priemer 108.6
-Gen 110 | Najlepsy fitness: 113/114 | Priemer 107.9
-Gen 120 | Najlepsy fitness: 113/114 | Priemer 108.9
-Gen 130 | Najlepsy fitness: 113/114 | Priemer 108.2
-Gen 140 | Najlepsy fitness: 113/114 | Priemer 108.1
+Gen  10 | Najlepsy fitness: 110/114 | Priemer  99.5
+Gen  20 | Najlepsy fitness: 110/114 | Priemer  96.7
+Gen  30 | Najlepsy fitness: 113/114 | Priemer 107.4
+Gen  40 | Najlepsy fitness: 113/114 | Priemer 109.7
+Gen  50 | Najlepsy fitness: 114/114 | Priemer 108.6
+Gen  54 | Najlepsy fitness: 114/114 | Priemer 110.4
+
+ 	 Nasli sme 100% riesenie v Generacii 54!
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness:  99/114 | Priemer  60.1
-Gen  10 | Najlepsy fitness: 111/114 | Priemer 104.6
-Gen  20 | Najlepsy fitness: 112/114 | Priemer 104.0
-Gen  30 | Najlepsy fitness: 113/114 | Priemer 108.8
-Gen  40 | Najlepsy fitness: 113/114 | Priemer 110.3
-Gen  50 | Najlepsy fitness: 113/114 | Priemer 107.7
-Gen  60 | Najlepsy fitness: 113/114 | Priemer 106.1
-Gen  70 | Najlepsy fitness: 113/114 | Priemer 110.1
-Gen  80 | Najlepsy fitness: 113/114 | Priemer 108.5
-Gen  90 | Najlepsy fitness: 113/114 | Priemer 108.7
-Gen 100 | Najlepsy fitness: 113/114 | Priemer 108.6
-Gen 110 | Najlepsy fitness: 113/114 | Priemer 108.8
-Gen 120 | Najlepsy fitness: 113/114 | Priemer 106.0
-Gen 130 | Najlepsy fitness: 113/114 | Priemer 107.9
-Gen 140 | Najlepsy fitness: 113/114 | Priemer 108.2
+Gen  10 | Najlepsy fitness: 112/114 | Priemer 102.4
+Gen  17 | Najlepsy fitness: 114/114 | Priemer 109.7
+
+ 	 Nasli sme 100% riesenie v Generacii 17!
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness: 100/114 | Priemer  60.7
-Gen  10 | Najlepsy fitness: 113/114 | Priemer 103.3
-Gen  16 | Najlepsy fitness: 114/114 | Priemer 108.8
+Gen  10 | Najlepsy fitness: 114/114 | Priemer 105.7
 
- 	 Nasli sme 100% riesenie v Generacii 16!
-Mutacia 2%                 113.60          60%               17.3
-  seed 42: fitness 114, úspech po 28 generáciách
-  seed 43: fitness 114, úspech po 7 generáciách
-  seed 44: fitness 113, dosiahnutý limit 150 generácií
-  seed 45: fitness 113, dosiahnutý limit 150 generácií
-  seed 46: fitness 114, úspech po 17 generáciách
-Mutacia 8%                 114.00         100%               39.6
-  seed 42: fitness 114, úspech po 7 generáciách
+ 	 Nasli sme 100% riesenie v Generacii 10!
+Mutacia 2%                 114.00          80%               22.5
+  seed 42: fitness 114, dosiahnutý limit 150 generácií, mnich uviazol
   seed 43: fitness 114, úspech po 6 generáciách
-  seed 44: fitness 114, úspech po 141 generáciách
-  seed 45: fitness 114, úspech po 34 generáciách
-  seed 46: fitness 114, úspech po 10 generáciách
+  seed 44: fitness 114, úspech po 55 generáciách
+  seed 45: fitness 114, úspech po 18 generáciách
+  seed 46: fitness 114, úspech po 11 generáciách
+Mutacia 8%                 114.00          80%               18.0
+  seed 42: fitness 114, úspech po 23 generáciách
+  seed 43: fitness 114, úspech po 9 generáciách
+  seed 44: fitness 114, dosiahnutý limit 150 generácií, mnich uviazol
+  seed 45: fitness 114, úspech po 31 generáciách
+  seed 46: fitness 114, úspech po 9 generáciách
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness:  98/114 | Priemer  56.4
-Gen  10 | Najlepsy fitness: 111/114 | Priemer  72.0
-Gen  20 | Najlepsy fitness: 114/114 | Priemer  71.6
-
- 	 Nasli sme 100% riesenie v Generacii 20!
+Gen  10 | Najlepsy fitness: 113/114 | Priemer  75.1
+Gen  20 | Najlepsy fitness: 114/114 | Priemer  74.0
+Gen  30 | Najlepsy fitness: 114/114 | Priemer  74.6
+Gen  40 | Najlepsy fitness: 114/114 | Priemer  75.6
+Gen  50 | Najlepsy fitness: 114/114 | Priemer  72.7
+Gen  60 | Najlepsy fitness: 114/114 | Priemer  77.6
+Gen  70 | Najlepsy fitness: 114/114 | Priemer  75.3
+Gen  80 | Najlepsy fitness: 114/114 | Priemer  70.4
+Gen  90 | Najlepsy fitness: 114/114 | Priemer  73.8
+Gen 100 | Najlepsy fitness: 114/114 | Priemer  80.2
+Gen 110 | Najlepsy fitness: 114/114 | Priemer  74.9
+Gen 120 | Najlepsy fitness: 114/114 | Priemer  76.7
+Gen 130 | Najlepsy fitness: 114/114 | Priemer  75.2
+Gen 140 | Najlepsy fitness: 114/114 | Priemer  76.7
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness: 105/114 | Priemer  58.4
-Gen  10 | Najlepsy fitness: 109/114 | Priemer  77.0
-Gen  20 | Najlepsy fitness: 110/114 | Priemer  75.0
-Gen  30 | Najlepsy fitness: 111/114 | Priemer  73.8
-Gen  40 | Najlepsy fitness: 112/114 | Priemer  77.7
-Gen  50 | Najlepsy fitness: 112/114 | Priemer  75.2
-Gen  60 | Najlepsy fitness: 112/114 | Priemer  78.6
-Gen  70 | Najlepsy fitness: 112/114 | Priemer  78.1
-Gen  71 | Najlepsy fitness: 114/114 | Priemer  78.4
+Gen  10 | Najlepsy fitness: 112/114 | Priemer  79.4
+Gen  20 | Najlepsy fitness: 112/114 | Priemer  75.7
+Gen  30 | Najlepsy fitness: 113/114 | Priemer  72.2
+Gen  40 | Najlepsy fitness: 113/114 | Priemer  78.1
+Gen  50 | Najlepsy fitness: 113/114 | Priemer  74.5
+Gen  60 | Najlepsy fitness: 113/114 | Priemer  82.4
+Gen  66 | Najlepsy fitness: 114/114 | Priemer  77.1
 
- 	 Nasli sme 100% riesenie v Generacii 71!
+ 	 Nasli sme 100% riesenie v Generacii 66!
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness: 103/114 | Priemer  59.8
-Gen  10 | Najlepsy fitness: 113/114 | Priemer  74.9
-Gen  11 | Najlepsy fitness: 114/114 | Priemer  72.2
+Gen  10 | Najlepsy fitness: 110/114 | Priemer  75.4
+Gen  20 | Najlepsy fitness: 113/114 | Priemer  78.5
+Gen  30 | Najlepsy fitness: 114/114 | Priemer  79.7
+Gen  37 | Najlepsy fitness: 114/114 | Priemer  80.7
 
- 	 Nasli sme 100% riesenie v Generacii 11!
+ 	 Nasli sme 100% riesenie v Generacii 37!
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness:  99/114 | Priemer  60.1
-Gen  10 | Najlepsy fitness: 107/114 | Priemer  71.9
-Gen  20 | Najlepsy fitness: 112/114 | Priemer  74.6
-Gen  30 | Najlepsy fitness: 112/114 | Priemer  76.5
-Gen  40 | Najlepsy fitness: 112/114 | Priemer  73.3
-Gen  50 | Najlepsy fitness: 112/114 | Priemer  81.0
-Gen  51 | Najlepsy fitness: 114/114 | Priemer  80.5
+Gen  10 | Najlepsy fitness: 112/114 | Priemer  76.8
+Gen  20 | Najlepsy fitness: 113/114 | Priemer  75.3
+Gen  30 | Najlepsy fitness: 114/114 | Priemer  79.4
+Gen  40 | Najlepsy fitness: 114/114 | Priemer  80.0
+Gen  50 | Najlepsy fitness: 114/114 | Priemer  79.4
+Gen  60 | Najlepsy fitness: 114/114 | Priemer  79.8
+Gen  70 | Najlepsy fitness: 114/114 | Priemer  76.8
+Gen  73 | Najlepsy fitness: 114/114 | Priemer  81.7
 
- 	 Nasli sme 100% riesenie v Generacii 51!
+ 	 Nasli sme 100% riesenie v Generacii 73!
 
 !	 Zaciname Evoluciu (TOURNAMENT) 	!
 Gen   0 | Najlepsy fitness: 100/114 | Priemer  60.7
-Gen   8 | Najlepsy fitness: 114/114 | Priemer  76.8
+Gen  10 | Najlepsy fitness: 113/114 | Priemer  70.7
+Gen  20 | Najlepsy fitness: 113/114 | Priemer  74.2
+Gen  30 | Najlepsy fitness: 113/114 | Priemer  75.0
+Gen  31 | Najlepsy fitness: 114/114 | Priemer  71.4
 
- 	 Nasli sme 100% riesenie v Generacii 8!
-Mutacia 25%                114.00         100%               33.2
-  seed 42: fitness 114, úspech po 21 generáciách
-  seed 43: fitness 114, úspech po 72 generáciách
-  seed 44: fitness 114, úspech po 12 generáciách
-  seed 45: fitness 114, úspech po 52 generáciách
-  seed 46: fitness 114, úspech po 9 generáciách
+ 	 Nasli sme 100% riesenie v Generacii 31!
+Mutacia 25%                114.00          80%               52.8
+  seed 42: fitness 114, dosiahnutý limit 150 generácií, mnich uviazol
+  seed 43: fitness 114, úspech po 67 generáciách
+  seed 44: fitness 114, úspech po 38 generáciách
+  seed 45: fitness 114, úspech po 74 generáciách
+  seed 46: fitness 114, úspech po 32 generáciách
 
-Najlepsie riesenie: Ruleta, seed 42, fitness 114/114
- 0 |  6  8  8  8  8  8  6  4  7  7  1  2
- 1 |  6  8  8  8  8  K  6  4  7  7  1  2
- 2 |  6  K  8  8  8  8  6  4  7  7  1  2
- 3 |  6  8  8  8  K  8  6  4  7  7  1  2
- 4 |  6  8  K  8  8  8  6  4  7  7  1  2
- 5 |  6  6  6  6  6  6  6  4  7  7  1  2
- 6 |  4  4  4  4  4  4  4  4  K  K  1  2
- 7 |  3  3  3  3  3  3  3  3  3  3  1  2
- 8 |  5  5  5  5  5  5  5  5  5  3  1  2
- 9 |  5  5  5  5  5  5  5  5  5  3  1  2
+Najlepsie riesenie: Ruleta, seed 43, fitness 114/114, uspesny odchod: True
+ 0 |  4  4  4  4  4  4  2  5  7  7  1  3
+ 1 |  8  8  8  8  8  K  2  5  7  7  1  3
+ 2 |  8  K  8  8  8  8  2  5  7  7  1  3
+ 3 |  8  8  8  8  K  8  2  5  7  7  1  3
+ 4 |  8  8  K  8  8  8  2  5  7  7  1  3
+ 5 |  8  8  6  6  6  6  2  5  7  7  1  3
+ 6 |  8  8  6 10 10  6  2  5  K  K  1  3
+ 7 |  8  8  6 10 10  6  2  5  5  5  1  3
+ 8 |  8  8  6 10 10  6  2  9  9  5  1  3
+ 9 |  8  8  6 10 10  6  2  9  9  5  1  3
 Grafy: porovnanie_vyberu.png, vplyv_populacie.png, vplyv_mutacie.png

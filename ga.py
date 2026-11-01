@@ -21,6 +21,7 @@ class Individual:
         self.genes = genes if genes is not None else []
         self.fitness = 0
         self.grid = None
+        self.trapped = False
 
     def get_chromosome_tuples(self):
         return [g.to_tuple() for g in self.genes]
@@ -135,10 +136,10 @@ class GeneticAlgorithm:
         for gen in range(self.generations):
             # Ohodnotime vsetkych jednotlivcov v simulatore
             for index in population:
-                index.fitness, index.grid = self.garden.simulate(index.get_chromosome_tuples())
+                index.fitness, index.grid, index.trapped = self.garden.simulate(index.get_chromosome_tuples())
 
             #zoradime populaciu od najlepsieho po najhorsi
-            population.sort(key=lambda index: index.fitness, reverse=True)
+            population.sort(key=lambda index: (index.fitness, not index.trapped), reverse=True)
 
             best_ind = population[0]
             avg_fitness = sum(ind.fitness for ind in population) / len(population)
@@ -146,12 +147,13 @@ class GeneticAlgorithm:
             best_history.append(best_ind.fitness)
             avg_history.append(avg_fitness)
 
-            # vypiseme priebeh bud pre kazdych 10 generacii alebo 100 %
-            if gen % 10 == 0 or best_ind.fitness == self.garden.max_fitness:
+            # vypiseme priebeh bud pre kazdych 10 generacii alebo 100 % ak nie sa zasekol
+
+            if gen % 10 == 0 or (best_ind.fitness == self.garden.max_fitness and not best_ind.trapped):
                 print(f"Gen {gen:3d} | Najlepsy fitness: {best_ind.fitness:3d}/{self.garden.max_fitness} | Priemer {avg_fitness:5.1f}")
 
             # ak sme nasli 100% riesenie, koncime skor
-            if best_ind.fitness == self.garden.max_fitness:
+            if best_ind.fitness == self.garden.max_fitness and not best_ind.trapped:
                 print(f"\n \t Nasli sme 100% riesenie v Generacii {gen}!")
                 break
 
@@ -187,5 +189,7 @@ class GeneticAlgorithm:
             "best_fitness": best_ind.fitness,
             "best_grid": best_ind.grid,
             "best_history": best_history,
-            "avg_history": avg_history
+            "avg_history": avg_history,
+            "best_trapped": best_ind.trapped,
+            "success": best_ind.fitness == self.garden.max_fitness and not best_ind.trapped,
         }

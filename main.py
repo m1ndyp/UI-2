@@ -23,7 +23,7 @@ def run_config(garden, selection, pop_size, mutation_rate):
         runs.append({
             "seed": seed,
             "result": result,
-            "success": result["best_fitness"] == garden.max_fitness,
+            "success": result["success"],
             "generations": len(result["best_history"]),
         })
     return runs
@@ -47,11 +47,11 @@ def save_curves(garden, filename, title, configurations):
         representative = runs[0]["result"]
         best_ax.plot(representative["best_history"], label=label)
         avg_ax.plot(representative["avg_history"], label=label)
-    best_ax.axhline(garden.max_fitness, color="black", linestyle=":", label="Úplné pokrytie")
-    best_ax.set_title(f"{title} — jednotlivé behy, seed {SEEDS[0]}")
-    best_ax.set_ylabel("Najlepšia fitness")
-    avg_ax.set_ylabel("Priemerná fitness")
-    avg_ax.set_xlabel("Generácia (od 0)")
+    best_ax.axhline(garden.max_fitness, color="black", linestyle=":", label="Uplne pokrytie")
+    best_ax.set_title(f"{title} - jednotlive behy, seed {SEEDS[0]}")
+    best_ax.set_ylabel("Najlepsia fitness")
+    avg_ax.set_ylabel("Priemerna fitness")
+    avg_ax.set_xlabel("Generacia (od 0)")
     for ax in (best_ax, avg_ax):
         ax.grid(alpha=0.3)
         ax.legend()
@@ -73,7 +73,7 @@ def main():
             ("Turnaj", "tournament", 100, 0.08),
         ],
         "Velkost populacie": [
-            (f"Populácia {n}", "tournament", n, 0.08) for n in (30, 100, 200)
+            (f"Populacia {n}", "tournament", n, 0.08) for n in (30, 100, 200)
         ],
         "Miera mutacie": [
             (f"Mutacia {p:.0%}", "tournament", 100, p) for p in (0.02, 0.08, 0.25)
@@ -81,7 +81,7 @@ def main():
     }
     filenames = {
         "Vyber rodicov": "porovnanie_vyberu.png",
-        "Velkosť populacie": "vplyv_populacie.png",
+        "Velkost populacie": "vplyv_populacie.png",
         "Miera mutacie": "vplyv_mutacie.png",
     }
     cache = {}
@@ -101,7 +101,7 @@ def main():
             print_summary(label, runs)
             for run in runs:
                 result = run["result"]
-                if best_result is None or result["best_fitness"] > best_result["best_fitness"]:
+                if best_result is None or (result["best_fitness"], result["success"]) > (best_result["best_fitness"], best_result["success"]):
                     best_result = result
                     best_description = f"{label}, seed {run['seed']}"
         save_curves(garden, filenames[group], group, group_runs)

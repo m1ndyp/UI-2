@@ -183,5 +183,5 @@ class ZenGarden:
                     trapped = True
                     break
             if trapped:
-                return raked_count, grid
-        return raked_count, grid
+                return raked_count, grid, True
+        return raked_count, grid, False

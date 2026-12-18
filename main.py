@@ -41,7 +41,6 @@ def print_summary(label, runs):
 
 
 def save_curves(garden, filename, title, configurations):
-    # Zobrazi jeden beh kazdeho nastavenia s rovnakym sidom
     fig, (best_ax, avg_ax) = plt.subplots(2, 1, figsize=(10, 8), sharex=True)
     for label, runs in configurations.items():
         representative = runs[0]["result"]
